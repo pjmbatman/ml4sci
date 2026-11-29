@@ -3,7 +3,7 @@
 <a href="https://ml4sci.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/ko/banner-dark.webp">
-    <img src=".github/assets/ko/banner-light.webp" alt="Machine Learning for Science: 과학 연구에 머신러닝을 들여오려는 연구자를 위한 인터랙티브 로드맵" width="100%">
+    <img src=".github/assets/ko/banner-light.webp" alt="Machine Learning for Science: 과학 연구에 머신러닝을 들여오려는 연구자를 위한 인터랙티브 책" width="100%">
   </picture>
 </a>
 
